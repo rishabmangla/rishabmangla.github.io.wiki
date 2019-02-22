@@ -1,4 +1,4 @@
-[https://github.com/junegunn/fzf FZF] is the Fuzzy Finder.  A fast curses based CLI for searching a list of inputs.
+[FZF](https://github.com/junegunn/fzf) is the Fuzzy Finder.  A fast curses based CLI for searching a list of inputs.
 
 It's very useful for navigating and scripting workflows with large amounts of inputs like our code repositories.
 
